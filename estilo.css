@@ -1,0 +1,155 @@
+.cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+.carousel-slide {
+    
+    height: 400px;
+    object-fit: contain;
+
+    max-width: 800px; /* largura máxima */
+    margin: auto;
+}
+
+.carousel {
+    max-width: 800px;
+    margin: auto;
+}
+
+
+
+.cards-container {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    width: 300px;
+    background-color: rgb(165, 113, 156);
+}
+
+
+/* Tablet */
+@media(max-width: 768px) {
+    .cards-container {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+
+/* Celular */
+@media (max-width: 576px) {
+    .cards-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90%;
+        background-color: rgb(209, 161, 201);
+    }
+}
+
+
+.cabecalho {
+    background-color: rgb(165, 84, 131);
+    padding: 20px;
+}
+.navbar {
+    background-color: rgb(206, 78, 157) !important;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    .cabecalho {
+        background-color: #d98cb3;
+    }
+
+    .cards-container {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .navbar {
+        background-color: rgb(119, 43, 96) !important;
+    }
+}
+
+
+
+/* Celular */
+@media (max-width: 576px) {
+    .cabecalho {
+        background-color: #a04778;
+    }
+
+    .cards-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    .navbar {
+        background-color: #b66084 !important;
+    }
+}
+
+
+.menu {
+    background-color: #91487b;
+    padding: 30px;
+}
+
+/* Tablet */
+@media (min-width: 577px) and (max-width: 768px) {
+    .menu {
+        background-color: #f197db; 
+    }
+}
+
+/* Celular */
+@media (max-width: 576px) {
+    .menu {
+        background-color: #dd70bc;
+    }
+}
+
+.row {
+    background-color: #91487b;
+}
+
+
+@media (min-width: 577px) and (max-width: 768px) {
+    .row{
+        background-color: #f197db;
+    }
+}
+
+@media (max-width: 576px) {
+    .row{
+        background-color: #dd70bc;
+    }
+}
+
+.depoimentos {
+    background-color: #a04778;
+}
+
+@media (min-width: 577px) and (max-width: 768px) {
+    .depoimentos {
+        background-color: rgb(209, 137, 197);
+    }
+}
+
+@media (max-width: 576px) {
+    .depoimentos {
+        background-color: rgb(238, 148, 208);
+    }
+}
+
